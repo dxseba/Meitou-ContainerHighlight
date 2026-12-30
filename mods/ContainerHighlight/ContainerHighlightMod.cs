@@ -15,6 +15,7 @@ public sealed class ContainerHighlightMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         string? original = OriginalFolder.Find(context);
         if (original is not null) context.AddTranslations("container_highlight", original);
 

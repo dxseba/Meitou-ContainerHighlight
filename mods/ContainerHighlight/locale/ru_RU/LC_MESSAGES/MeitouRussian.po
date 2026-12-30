@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "reject_filtered (no record)"
+msgstr "Отклонить_фильтрировать (без записи)"
+
+msgid "match (storage function)"
+msgstr "Соответствие (функция хранения)"
+
+msgid "match (name)"
+msgstr "Совпадение по названию"
+
+msgid "Highlight key"
+msgstr "Клавиша подсветки"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Enable Container Highlight runtime behavior"
+msgstr "Включить Container Highlight Runtime"
+
+msgid "Max highlight distance"
+msgstr "Макс показывает расстояние"
+
+msgid "Maximum scan radius in meters for nearby container detection"
+msgstr "Максимальный радиус сканирования в метрах для обнаружения близлежащих контейнеров"
+
+msgid "Show icons"
+msgstr "Показывать значки"
+
+msgid "Show screen-space icon markers above matched containers"
+msgstr "Показать маркеры значков экранного пространства над согласованными контейнерами"
+
+msgid "Show text"
+msgstr "Показать текст"
+
+msgid "Show screen-space text markers above matched containers"
+msgstr "Показать текстовые маркеры экранного пространства над согласованными контейнерами"
+
+msgid "Marker text"
+msgstr "Маркерный текст"
+
+msgid "Text shown above matched containers when Show text is enabled"
+msgstr "Текст, показанный выше сопоставленных контейнеров, когда текст Show включен"
+
+msgid "Marker color"
+msgstr "Цвет маркировки"
+
+msgid "RGB color for marker text and icon"
+msgstr "Цвет RGB для текста маркера и значка"
+
+msgid "Enable tint"
+msgstr "Включите оттенок"
+
+msgid "Apply model tint to matched containers when the highlight gate is active"
+msgstr "Применяйте оттенок модели к соответствующим контейнерам, когда затвор подсветки активен"
+
+msgid "Tint color"
+msgstr "Оттенок цвета"
+
+msgid "RGB tint color for highlighted containers; JSON alpha is preserved"
+msgstr "Цвет оттенка RGB для выделенных контейнеров; JSON альфа сохраняется"
+
+msgid "Tint empty containers separately"
+msgstr "Оттенок пустых контейнеров отдельно"
+
+msgid "Empty container tint"
+msgstr "Пустой контейнерный оттенок"
+
+msgid "RGB color (#RRGGBB) for containers without items"
+msgstr "Цвет RGB (#RRGGBB) для контейнеров без предметов"
+
+msgid "Debug logging"
+msgstr "Отладочный журнал"
+
+msgid "Write probe summaries and diagnostics to RE_Kenshi_log.txt"
+msgstr "Напишите резюме зондов и диагностику для RE_Kenshi_log.txt"
+
+msgid "Log nearby probe snapshot"
+msgstr "Лог поблизости зонд снимок"
+
+msgid "Dump nearby scanned objects and filter decisions into RE_Kenshi_log.txt for barrel/container debugging"
+msgstr "Бросьте близлежащие сканируемые объекты и фильтруйте решения RE_Kenshi_log.txt для отладки ствола/контейнера"
