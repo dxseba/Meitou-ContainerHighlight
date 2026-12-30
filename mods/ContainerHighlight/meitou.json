@@ -1,0 +1,8 @@
+{
+  "id": "dxseba.containerhighlight",
+  "version": "1.0.2",
+  "apiVersion": 2,
+  "assemblies": ["ContainerHighlight.dll"],
+  "entry": "Meitou.ContainerHighlight.ContainerHighlightMod",
+  "gameVersion": ">=0.37.0"
+}
